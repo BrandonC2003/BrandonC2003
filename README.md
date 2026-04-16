@@ -1,16 +1,25 @@
-## Hi there 👋
+# 👋 Hola, soy Brandon Castro
 
-<!--
-**BrandonC2003/BrandonC2003** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Desarrollador .NET apasionado por la creación de software eficiente y escalable.
 
-Here are some ideas to get you started:
+## 🚀 Sobre mí
+- 🔧 Experiencia en desarrollo de APIs y personalización de sistemas
+- 🗄️ Optimización de consultas SQL y manejo de bases de datos
+- ⚙️ Interesado en arquitectura de software y buenas prácticas
+- ☁️ Actualmente aprendiendo Ciberseguridad, Cloud y DevOps
+- 📡 Explorando integración de soluciones IoT
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tecnologías y herramientas
+- Backend: .NET / C#, C++
+- Base de datos: SQL Server, Oracle, PostgreSQL, MongoDB
+- Frontend: JavaScript, CSS, React
+- Otros: Git, Docker, Bash, PowerShell
+
+## 📈 Actualmente
+- Aprendiendo sobre DevOps y CI/CD
+- Profundizando en arquitectura limpia
+- Construyendo proyectos personales enfocados en IoT y cloud
+
+## 📫 Contacto
+- 💼 LinkedIn: https://www.linkedin.com/in/brandon-alexander-castro-contreras-291776268/
+- 📧 Email: brandoncastro200314@gmail.com
